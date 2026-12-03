@@ -109,6 +109,41 @@ ol {
   font-weight: 500;
   margin-top: 14px;
 }
+.edu-note {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-top: 18px;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  background: var(--accent-soft);
+}
+.edu-note__icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 14px;
+}
+.edu-note strong {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.edu-note p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;

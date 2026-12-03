@@ -20,7 +20,7 @@ export interface Content {
   experience: { title: string; subtitle: string; items: { company: string; place: string; role: string; period: string; points: string[]; tags: string[] }[] };
   projects: { title: string; subtitle: string; code: string; items: { name: string; desc: string; tags: string[]; href?: string; badge?: string }[] };
   skills: { title: string; subtitle: string; groups: { name: string; items: string[] }[] };
-  education: { title: string; subtitle: string; school: string; degree: string; period: string; meta: string };
+  education: { title: string; subtitle: string; school: string; degree: string; period: string; meta: string; highlight: { label: string; text: string } };
   awards: { title: string; subtitle: string; items: { name: string; desc: string }[] };
   contact: { title: string; heading: string; text: string };
   footer: { built: string; top: string };
@@ -72,6 +72,7 @@ export const content: Record<Lang, Content> = {
             "Rebuilt a cross-platform mobile application from scratch as part of a major application update.",
             "Implemented mobile interfaces and integrated application features with REST APIs and authentication.",
             "Independently managed development using Git/GitHub, from implementation and integration to testing and bug fixing.",
+            "Structured the codebase around reusable components to keep the app consistent, maintainable and smooth on both iOS and Android.",
           ],
           tags: ["React Native", "TypeScript", "REST API", "Git"],
         },
@@ -80,7 +81,12 @@ export const content: Record<Lang, Content> = {
           place: "Kadıköy, Istanbul",
           role: "IT Intern",
           period: "Jun 2025 – Jul 2025",
-          points: ["Worked on internal IT systems and participated in system monitoring."],
+          points: [
+            "Worked on internal IT systems and participated in system monitoring at one of Türkiye's largest public institutions.",
+            "Tracked the status of systems and services, and reported irregularities to the IT team.",
+            "Supported day-to-day IT operations and helped resolve routine technical requests.",
+            "Observed how IT infrastructure keeps a large organization running, and followed its security and operating procedures.",
+          ],
           tags: ["IT Systems", "Monitoring"],
         },
         {
@@ -88,7 +94,12 @@ export const content: Record<Lang, Content> = {
           place: "Küçükyalı, Istanbul",
           role: "E-Commerce Intern",
           period: "Jul 2024 - Aug 2024",
-          points: ["Organized and categorized site content to improve user experience and site navigation."],
+          points: [
+            "Organized and categorized site content to improve user experience and site navigation.",
+            "Reviewed product listings and content, keeping them consistent, accurate and easy to find.",
+            "Learned how an online store works day to day, from catalog structure to how customers browse it.",
+            "Worked with the team to keep the site up to date and customer-friendly.",
+          ],
           tags: ["E-Commerce", "UX"],
         },
       ],
@@ -149,6 +160,10 @@ export const content: Record<Lang, Content> = {
       degree: "B.S. Information Systems Engineering",
       period: "Aug 2022 – Jul 2026",
       meta: "GPA 3.10 / 4.00 · Honor student",
+      highlight: {
+        label: "Ahead of schedule",
+        text: "I took upper-year courses early, which made my final year much lighter. That freed up time and energy to focus on developing myself: building projects, learning new technologies and growing beyond the curriculum.",
+      },
     },
     awards: {
       title: "Awards & Recognition",
@@ -233,6 +248,7 @@ export const content: Record<Lang, Content> = {
             "Büyük bir uygulama güncellemesi kapsamında çapraz platform bir mobil uygulamayı sıfırdan yeniden geliştirdim.",
             "Mobil arayüzleri geliştirdim; uygulama özelliklerini REST API'ler ve kimlik doğrulama ile entegre ettim.",
             "Git/GitHub kullanarak geliştirme sürecini uçtan uca, yani uygulama, entegrasyon, test ve hata ayıklama aşamalarını bağımsız yönettim.",
+            "Kod tabanını yeniden kullanılabilir bileşenler etrafında kurgulayarak uygulamanın tutarlı, sürdürülebilir ve hem iOS hem Android'de akıcı çalışmasını sağladım.",
           ],
           tags: ["React Native", "TypeScript", "REST API", "Git"],
         },
@@ -241,7 +257,12 @@ export const content: Record<Lang, Content> = {
           place: "Kadıköy, İstanbul",
           role: "BT Stajyeri",
           period: "Haz 2025 – Tem 2025",
-          points: ["Kurum içi BT sistemleri üzerinde çalıştım ve sistem izleme faaliyetlerine katıldım."],
+          points: [
+            "Türkiye'nin büyük kamu kurumlarından birinde kurum içi BT sistemleri üzerinde çalıştım ve sistem izleme faaliyetlerine katıldım.",
+            "Sistem ve servislerin durumunu takip ettim, olağan dışı durumları BT ekibine ilettim.",
+            "Günlük BT operasyonlarına destek verdim ve rutin teknik taleplerin çözümüne yardımcı oldum.",
+            "BT altyapısının büyük bir kurumu nasıl ayakta tuttuğunu yakından gözlemledim; güvenlik ve çalışma prosedürlerine uyum sağladım.",
+          ],
           tags: ["BT Sistemleri", "İzleme"],
         },
         {
@@ -249,7 +270,12 @@ export const content: Record<Lang, Content> = {
           place: "Küçükyalı, İstanbul",
           role: "E-Ticaret Stajyeri",
           period: "Tem 2024 - Ağu 2024",
-          points: ["Kullanıcı deneyimini ve site gezinmesini iyileştirmek için site içeriklerini düzenledim ve kategorilendirdim."],
+          points: [
+            "Kullanıcı deneyimini ve site gezinmesini iyileştirmek için site içeriklerini düzenledim ve kategorilendirdim.",
+            "Ürün listelemelerini ve içerikleri inceleyerek tutarlı, doğru ve kolay bulunabilir olmalarını sağladım.",
+            "Bir online mağazanın katalog yapısından müşterilerin sitede gezinme biçimine kadar günlük işleyişini öğrendim.",
+            "Siteyi güncel ve müşteri dostu tutmak için ekiple birlikte çalıştım.",
+          ],
           tags: ["E-Ticaret", "UX"],
         },
       ],
@@ -310,6 +336,10 @@ export const content: Record<Lang, Content> = {
       degree: "Bilişim Sistemleri Mühendisliği, Lisans",
       period: "Ağu 2022 – Tem 2026",
       meta: "Not ortalaması 3.10 / 4.00 · Onur öğrencisi",
+      highlight: {
+        label: "Planın bir adım önünde",
+        text: "Üstten ders aldığım için son sınıfım çok rahat geçti. Bu sayede kendimi geliştirmeye vakit ve enerji ayırabildim: projeler üretmek, yeni teknolojiler öğrenmek ve müfredatın ötesine geçmek için.",
+      },
     },
     awards: {
       title: "Ödüller ve Başarılar",

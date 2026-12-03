@@ -321,6 +321,13 @@ export default function App() {
                 <span className="period">{t.education.period}</span>
               </div>
               <p className="accent">{t.education.meta}</p>
+              <aside className="edu-note">
+                <span className="edu-note__icon" aria-hidden="true">✦</span>
+                <div>
+                  <strong>{t.education.highlight.label}</strong>
+                  <p>{t.education.highlight.text}</p>
+                </div>
+              </aside>
             </GlowCard>
           </div>
         </section>
